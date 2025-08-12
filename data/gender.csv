@@ -1,0 +1,138 @@
+School,Program,Academic Year,Male(%),Female(%),Program/School,FileType
+Business,BA Management,2018,64,36,BA.MGMT,Enrollment_Gender_breakdown
+Business,BA Management,2019,64,36,BA.MGMT,Enrollment_Gender_breakdown
+Business,BA Management,2020,66,34,BA.MGMT,Enrollment_Gender_breakdown
+Business,BA Management,2021,68,32,BA.MGMT,Enrollment_Gender_breakdown
+Business,BA Management,2022,64,36,BA.MGMT,Enrollment_Gender_breakdown
+Business,BA Management,2023,62,38,BA.MGMT,Enrollment_Gender_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2018,54,46,BA.OLH,Enrollment_Gender_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2019,64,36,BA.OLH,Enrollment_Gender_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2020,74,26,BA.OLH,Enrollment_Gender_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2021,74,26,BA.OLH,Enrollment_Gender_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2022,61,39,BA.OLH,Enrollment_Gender_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2023,53,47,BA.OLH,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2019,50,50,BA.PSYCH,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2020,45,55,BA.PSYCH,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2021,51,49,BA.PSYCH,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2022,51,49,BA.PSYCH,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2023,51,49,BA.PSYCH,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Accounting,2018,100,0,BS.ACCTG,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Accounting,2019,35,65,BS.ACCTG,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Accounting,2020,51,49,BS.ACCTG,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Accounting,2021,59,41,BS.ACCTG,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Accounting,2022,65,35,BS.ACCTG,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Accounting,2023,40,60,BS.ACCTG,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2018,0,0,BS.AML,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2019,0,0,BS.AML,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2020,0,0,BS.AML,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2021,0,0,BS.AML,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2022,0,0,BS.AML,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2023,33,67,BS.AML,Enrollment_Gender_breakdown
+Business,BS in Business,2018,69,31,BS.BUSN,Enrollment_Gender_breakdown
+Business,BS in Business,2019,72,28,BS.BUSN,Enrollment_Gender_breakdown
+Business,BS in Business,2020,73,27,BS.BUSN,Enrollment_Gender_breakdown
+Business,BS in Business,2021,78,22,BS.BUSN,Enrollment_Gender_breakdown
+Business,BS in Business,2022,78,22,BS.BUSN,Enrollment_Gender_breakdown
+Business,BS in Business,2023,72,28,BS.BUSN,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2018,54,46,BS.DA,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2019,84,16,BS.DA,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2020,90,10,BS.DA,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2021,88,12,BS.DA,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2022,82,18,BS.DA,Enrollment_Gender_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2023,68,32,BS.DA,Enrollment_Gender_breakdown
+Business,Ageno School of Business,2018,54,46,Business School,Enrollment_Gender_breakdown
+Business,Ageno School of Business,2019,55,45,Business School,Enrollment_Gender_breakdown
+Business,Ageno School of Business,2020,58,42,Business School,Enrollment_Gender_breakdown
+Business,Ageno School of Business,2021,59,41,Business School,Enrollment_Gender_breakdown
+Business,Ageno School of Business,2022,67,33,Business School,Enrollment_Gender_breakdown
+Business,Ageno School of Business,2023,64,36,Business School,Enrollment_Gender_breakdown
+Business,DBA,2018,63,37,DBA,Enrollment_Gender_breakdown
+Business,DBA,2019,64,36,DBA,Enrollment_Gender_breakdown
+Business,DBA,2020,72,28,DBA,Enrollment_Gender_breakdown
+Business,DBA,2021,70,30,DBA,Enrollment_Gender_breakdown
+Business,DBA,2022,96,4,DBA,Enrollment_Gender_breakdown
+Business,DBA,2023,93,7,DBA,Enrollment_Gender_breakdown
+Institutional,Institutional,2018,50,50,Institutional,Enrollment_Gender_breakdown
+Institutional,Institutional,2019,51,49,Institutional,Enrollment_Gender_breakdown
+Institutional,Institutional,2020,54,46,Institutional,Enrollment_Gender_breakdown
+Institutional,Institutional,2021,56,44,Institutional,Enrollment_Gender_breakdown
+Institutional,Institutional,2022,62,38,Institutional,Enrollment_Gender_breakdown
+Institutional,Institutional,2023,60,40,Institutional,Enrollment_Gender_breakdown
+Law,School of Law,2018,42,58,Law School,Enrollment_Gender_breakdown
+Law,School of Law,2019,41,59,Law School,Enrollment_Gender_breakdown
+Law,School of Law,2020,39,61,Law School,Enrollment_Gender_breakdown
+Law,School of Law,2021,39,61,Law School,Enrollment_Gender_breakdown
+Law,School of Law,2022,44,56,Law School,Enrollment_Gender_breakdown
+Law,School of Law,2023,41,59,Law School,Enrollment_Gender_breakdown
+Business,MBA,2018,57,43,MBA,Enrollment_Gender_breakdown
+Business,MBA,2019,55,45,MBA,Enrollment_Gender_breakdown
+Business,MBA,2020,59,41,MBA,Enrollment_Gender_breakdown
+Business,MBA,2021,62,38,MBA,Enrollment_Gender_breakdown
+Business,MBA,2022,77,23,MBA,Enrollment_Gender_breakdown
+Business,MBA,2023,65,35,MBA,Enrollment_Gender_breakdown
+Business,MS in Accounting Data and Analytics,2018,54,46,MS.ADA,Enrollment_Gender_breakdown
+Business,MS in Accounting Data and Analytics,2019,10,90,MS.ADA,Enrollment_Gender_breakdown
+Business,MS in Accounting Data and Analytics,2020,38,62,MS.ADA,Enrollment_Gender_breakdown
+Business,MS in Accounting Data and Analytics,2021,43,57,MS.ADA,Enrollment_Gender_breakdown
+Business,MS in Accounting Data and Analytics,2022,44,56,MS.ADA,Enrollment_Gender_breakdown
+Business,MS in Accounting Data and Analytics,2023,50,50,MS.ADA,Enrollment_Gender_breakdown
+Business,MS in Advanced Financial Planning,2018,74,26,MS.AFP,Enrollment_Gender_breakdown
+Business,MS in Advanced Financial Planning,2019,77,23,MS.AFP,Enrollment_Gender_breakdown
+Business,MS in Advanced Financial Planning,2020,73,27,MS.AFP,Enrollment_Gender_breakdown
+Business,MS in Advanced Financial Planning,2021,67,33,MS.AFP,Enrollment_Gender_breakdown
+Business,MS in Advanced Financial Planning,2022,63,37,MS.AFP,Enrollment_Gender_breakdown
+Business,MS in Advanced Financial Planning,2023,70,30,MS.AFP,Enrollment_Gender_breakdown
+Business,MS in Business Analytic,2018,56,44,MS.BA,Enrollment_Gender_breakdown
+Business,MS in Business Analytic,2019,60,40,MS.BA,Enrollment_Gender_breakdown
+Business,MS in Business Analytic,2020,63,37,MS.BA,Enrollment_Gender_breakdown
+Business,MS in Business Analytic,2021,58,42,MS.BA,Enrollment_Gender_breakdown
+Business,MS in Business Analytic,2022,79,21,MS.BA,Enrollment_Gender_breakdown
+Business,MS in Business Analytic,2023,80,20,MS.BA,Enrollment_Gender_breakdown
+Business,MS in Finance,2018,61,39,MS.FIN,Enrollment_Gender_breakdown
+Business,MS in Finance,2019,70,30,MS.FIN,Enrollment_Gender_breakdown
+Business,MS in Finance,2020,65,35,MS.FIN,Enrollment_Gender_breakdown
+Business,MS in Finance,2021,67,33,MS.FIN,Enrollment_Gender_breakdown
+Business,MS in Finance,2022,75,25,MS.FIN,Enrollment_Gender_breakdown
+Business,MS in Finance,2023,69,31,MS.FIN,Enrollment_Gender_breakdown
+Business,MS in Financial Planning,2018,59,41,MS.FIPL,Enrollment_Gender_breakdown
+Business,MS in Financial Planning,2019,64,36,MS.FIPL,Enrollment_Gender_breakdown
+Business,MS in Financial Planning,2020,71,29,MS.FIPL,Enrollment_Gender_breakdown
+Business,MS in Financial Planning,2021,78,22,MS.FIPL,Enrollment_Gender_breakdown
+Business,MS in Financial Planning,2022,83,17,MS.FIPL,Enrollment_Gender_breakdown
+Business,MS in Financial Planning,2023,71,29,MS.FIPL,Enrollment_Gender_breakdown
+Business,MS in Information Technology Management,2018,61,39,MS.ITM,Enrollment_Gender_breakdown
+Business,MS in Information Technology Management,2019,60,40,MS.ITM,Enrollment_Gender_breakdown
+Business,MS in Information Technology Management,2020,68,32,MS.ITM,Enrollment_Gender_breakdown
+Business,MS in Information Technology Management,2021,78,22,MS.ITM,Enrollment_Gender_breakdown
+Business,MS in Information Technology Management,2022,71,29,MS.ITM,Enrollment_Gender_breakdown
+Business,MS in Information Technology Management,2023,70,30,MS.ITM,Enrollment_Gender_breakdown
+Business,MS in Project Management,2018,66,34,MS.PM,Enrollment_Gender_breakdown
+Business,MS in Project Management,2019,57,43,MS.PM,Enrollment_Gender_breakdown
+Business,MS in Project Management,2020,63,37,MS.PM,Enrollment_Gender_breakdown
+Business,MS in Project Management,2021,62,38,MS.PM,Enrollment_Gender_breakdown
+Business,MS in Project Management,2022,65,35,MS.PM,Enrollment_Gender_breakdown
+Business,MS in Project Management,2023,69,31,MS.PM,Enrollment_Gender_breakdown
+Business,MS in Taxation,2018,45,55,MS.TAX,Enrollment_Gender_breakdown
+Business,MS in Taxation,2019,46,54,MS.TAX,Enrollment_Gender_breakdown
+Business,MS in Taxation,2020,42,58,MS.TAX,Enrollment_Gender_breakdown
+Business,MS in Taxation,2021,43,57,MS.TAX,Enrollment_Gender_breakdown
+Business,MS in Taxation,2022,44,56,MS.TAX,Enrollment_Gender_breakdown
+Business,MS in Taxation,2023,45,55,MS.TAX,Enrollment_Gender_breakdown
+Accounting,School of Accounting,2018,39,61,School of Accounting,Enrollment_Gender_breakdown
+Accounting,School of Accounting,2019,40,60,School of Accounting,Enrollment_Gender_breakdown
+Accounting,School of Accounting,2020,42,58,School of Accounting,Enrollment_Gender_breakdown
+Accounting,School of Accounting,2021,53,47,School of Accounting,Enrollment_Gender_breakdown
+Accounting,School of Accounting,2022,60,40,School of Accounting,Enrollment_Gender_breakdown
+Accounting,School of Accounting,2023,41,59,School of Accounting,Enrollment_Gender_breakdown
+Taxation, Bruce F. Braden School of Taxation,2018,45,55,School of Taxation,Enrollment_Gender_breakdown
+Taxation, Bruce F. Braden School of Taxation,2019,46,54,School of Taxation,Enrollment_Gender_breakdown
+Taxation, Bruce F. Braden School of Taxation,2020,42,58,School of Taxation,Enrollment_Gender_breakdown
+Taxation, Bruce F. Braden School of Taxation,2021,43,57,School of Taxation,Enrollment_Gender_breakdown
+Taxation, Bruce F. Braden School of Taxation,2022,44,56,School of Taxation,Enrollment_Gender_breakdown
+Taxation, Bruce F. Braden School of Taxation,2023,45,55,School of Taxation,Enrollment_Gender_breakdown
+Undergraduate,School of Undergraduate Studies,2018,66,34,Undergraudate School,Enrollment_Gender_breakdown
+Undergraduate,School of Undergraduate Studies,2019,66,34,Undergraudate School,Enrollment_Gender_breakdown
+Undergraduate,School of Undergraduate Studies,2020,70,30,Undergraudate School,Enrollment_Gender_breakdown
+Undergraduate,School of Undergraduate Studies,2021,71,29,Undergraudate School,Enrollment_Gender_breakdown
+Undergraduate,School of Undergraduate Studies,2022,66,34,Undergraudate School,Enrollment_Gender_breakdown
+Undergraduate,School of Undergraduate Studies,2023,57,43,Undergraudate School,Enrollment_Gender_breakdown

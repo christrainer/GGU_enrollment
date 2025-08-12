@@ -1,0 +1,138 @@
+School,Program,Academic Year,Veteran(%),Non-veteran(%),Program/School,FileType
+Business,BA Management,2018,55,45,BA.MGMT,Enrollment_Vet_breakdown
+Business,BA Management,2019,62,38,BA.MGMT,Enrollment_Vet_breakdown
+Business,BA Management,2020,72,28,BA.MGMT,Enrollment_Vet_breakdown
+Business,BA Management,2021,80,20,BA.MGMT,Enrollment_Vet_breakdown
+Business,BA Management,2022,76,24,BA.MGMT,Enrollment_Vet_breakdown
+Business,BA Management,2023,65,35,BA.MGMT,Enrollment_Vet_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2018,0,100,BA.OLH,Enrollment_Vet_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2019,68,32,BA.OLH,Enrollment_Vet_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2020,83,17,BA.OLH,Enrollment_Vet_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2021,83,17,BA.OLH,Enrollment_Vet_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2022,77,23,BA.OLH,Enrollment_Vet_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2023,68,32,BA.OLH,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2019,65,35,BA.PSYCH,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2020,75,25,BA.PSYCH,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2021,82,18,BA.PSYCH,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2022,71,29,BA.PSYCH,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2023,62,38,BA.PSYCH,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Accounting,2018,100,0,BS.ACCTG,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Accounting,2019,22,78,BS.ACCTG,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Accounting,2020,49,51,BS.ACCTG,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Accounting,2021,61,39,BS.ACCTG,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Accounting,2022,60,40,BS.ACCTG,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Accounting,2023,35,65,BS.ACCTG,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2018,0,0,BS.AML,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2019,0,0,BS.AML,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2020,0,0,BS.AML,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2021,0,0,BS.AML,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2022,0,0,BS.AML,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2023,33,67,BS.AML,Enrollment_Vet_breakdown
+Business,BS in Business,2018,56,44,BS.BUSN,Enrollment_Vet_breakdown
+Business,BS in Business,2019,64,36,BS.BUSN,Enrollment_Vet_breakdown
+Business,BS in Business,2020,73,27,BS.BUSN,Enrollment_Vet_breakdown
+Business,BS in Business,2021,85,15,BS.BUSN,Enrollment_Vet_breakdown
+Business,BS in Business,2022,81,19,BS.BUSN,Enrollment_Vet_breakdown
+Business,BS in Business,2023,75,25,BS.BUSN,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2018,0,100,BS.DA,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2019,58,42,BS.DA,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2020,74,26,BS.DA,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2021,88,12,BS.DA,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2022,68,32,BS.DA,Enrollment_Vet_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2023,48,52,BS.DA,Enrollment_Vet_breakdown
+Business,Ageno School of Business,2018,29,71,Business School,Enrollment_Vet_breakdown
+Business,Ageno School of Business,2019,38,62,Business School,Enrollment_Vet_breakdown
+Business,Ageno School of Business,2020,49,51,Business School,Enrollment_Vet_breakdown
+Business,Ageno School of Business,2021,58,42,Business School,Enrollment_Vet_breakdown
+Business,Ageno School of Business,2022,30,70,Business School,Enrollment_Vet_breakdown
+Business,Ageno School of Business,2023,20,80,Business School,Enrollment_Vet_breakdown
+Business,DBA,2018,10,90,DBA,Enrollment_Vet_breakdown
+Business,DBA,2019,12,88,DBA,Enrollment_Vet_breakdown
+Business,DBA,2020,8,92,DBA,Enrollment_Vet_breakdown
+Business,DBA,2021,8,92,DBA,Enrollment_Vet_breakdown
+Business,DBA,2022,1,99,DBA,Enrollment_Vet_breakdown
+Business,DBA,2023,0,100,DBA,Enrollment_Vet_breakdown
+Institutional,Institutional,2018,18,82,Institutional,Enrollment_Vet_breakdown
+Institutional,Institutional,2019,24,76,Institutional,Enrollment_Vet_breakdown
+Institutional,Institutional,2020,34,66,Institutional,Enrollment_Vet_breakdown
+Institutional,Institutional,2021,43,57,Institutional,Enrollment_Vet_breakdown
+Institutional,Institutional,2022,25,75,Institutional,Enrollment_Vet_breakdown
+Institutional,Institutional,2023,14,86,Institutional,Enrollment_Vet_breakdown
+Law,School of Law,2018,3,97,Law School,Enrollment_Vet_breakdown
+Law,School of Law,2019,2,98,Law School,Enrollment_Vet_breakdown
+Law,School of Law,2020,2,98,Law School,Enrollment_Vet_breakdown
+Law,School of Law,2021,2,98,Law School,Enrollment_Vet_breakdown
+Law,School of Law,2022,2,98,Law School,Enrollment_Vet_breakdown
+Law,School of Law,2023,2,98,Law School,Enrollment_Vet_breakdown
+Business,MBA,2018,27,73,MBA,Enrollment_Vet_breakdown
+Business,MBA,2019,36,64,MBA,Enrollment_Vet_breakdown
+Business,MBA,2020,44,56,MBA,Enrollment_Vet_breakdown
+Business,MBA,2021,57,43,MBA,Enrollment_Vet_breakdown
+Business,MBA,2022,20,80,MBA,Enrollment_Vet_breakdown
+Business,MBA,2023,14,86,MBA,Enrollment_Vet_breakdown
+Business,MS in Accounting Data and Analytics,2018,0,100,MS.ADA,Enrollment_Vet_breakdown
+Business,MS in Accounting Data and Analytics,2019,0,100,MS.ADA,Enrollment_Vet_breakdown
+Business,MS in Accounting Data and Analytics,2020,20,80,MS.ADA,Enrollment_Vet_breakdown
+Business,MS in Accounting Data and Analytics,2021,20,80,MS.ADA,Enrollment_Vet_breakdown
+Business,MS in Accounting Data and Analytics,2022,16,84,MS.ADA,Enrollment_Vet_breakdown
+Business,MS in Accounting Data and Analytics,2023,14,86,MS.ADA,Enrollment_Vet_breakdown
+Business,MS in Advanced Financial Planning,2018,14,86,MS.AFP,Enrollment_Vet_breakdown
+Business,MS in Advanced Financial Planning,2019,14,86,MS.AFP,Enrollment_Vet_breakdown
+Business,MS in Advanced Financial Planning,2020,14,86,MS.AFP,Enrollment_Vet_breakdown
+Business,MS in Advanced Financial Planning,2021,0,100,MS.AFP,Enrollment_Vet_breakdown
+Business,MS in Advanced Financial Planning,2022,0,100,MS.AFP,Enrollment_Vet_breakdown
+Business,MS in Advanced Financial Planning,2023,5,95,MS.AFP,Enrollment_Vet_breakdown
+Business,MS in Business Analytic,2018,20,80,MS.BA,Enrollment_Vet_breakdown
+Business,MS in Business Analytic,2019,29,71,MS.BA,Enrollment_Vet_breakdown
+Business,MS in Business Analytic,2020,32,68,MS.BA,Enrollment_Vet_breakdown
+Business,MS in Business Analytic,2021,33,67,MS.BA,Enrollment_Vet_breakdown
+Business,MS in Business Analytic,2022,18,82,MS.BA,Enrollment_Vet_breakdown
+Business,MS in Business Analytic,2023,12,88,MS.BA,Enrollment_Vet_breakdown
+Business,MS in Finance,2018,14,86,MS.FIN,Enrollment_Vet_breakdown
+Business,MS in Finance,2019,27,73,MS.FIN,Enrollment_Vet_breakdown
+Business,MS in Finance,2020,40,60,MS.FIN,Enrollment_Vet_breakdown
+Business,MS in Finance,2021,37,63,MS.FIN,Enrollment_Vet_breakdown
+Business,MS in Finance,2022,40,60,MS.FIN,Enrollment_Vet_breakdown
+Business,MS in Finance,2023,35,65,MS.FIN,Enrollment_Vet_breakdown
+Business,MS in Financial Planning,2018,23,77,MS.FIPL,Enrollment_Vet_breakdown
+Business,MS in Financial Planning,2019,36,64,MS.FIPL,Enrollment_Vet_breakdown
+Business,MS in Financial Planning,2020,57,43,MS.FIPL,Enrollment_Vet_breakdown
+Business,MS in Financial Planning,2021,74,26,MS.FIPL,Enrollment_Vet_breakdown
+Business,MS in Financial Planning,2022,57,43,MS.FIPL,Enrollment_Vet_breakdown
+Business,MS in Financial Planning,2023,46,54,MS.FIPL,Enrollment_Vet_breakdown
+Business,MS in Information Technology Management,2018,9,91,MS.ITM,Enrollment_Vet_breakdown
+Business,MS in Information Technology Management,2019,19,81,MS.ITM,Enrollment_Vet_breakdown
+Business,MS in Information Technology Management,2020,43,57,MS.ITM,Enrollment_Vet_breakdown
+Business,MS in Information Technology Management,2021,58,42,MS.ITM,Enrollment_Vet_breakdown
+Business,MS in Information Technology Management,2022,50,50,MS.ITM,Enrollment_Vet_breakdown
+Business,MS in Information Technology Management,2023,23,77,MS.ITM,Enrollment_Vet_breakdown
+Business,MS in Project Management,2018,48,52,MS.PM,Enrollment_Vet_breakdown
+Business,MS in Project Management,2019,48,52,MS.PM,Enrollment_Vet_breakdown
+Business,MS in Project Management,2020,55,45,MS.PM,Enrollment_Vet_breakdown
+Business,MS in Project Management,2021,62,38,MS.PM,Enrollment_Vet_breakdown
+Business,MS in Project Management,2022,59,41,MS.PM,Enrollment_Vet_breakdown
+Business,MS in Project Management,2023,40,60,MS.PM,Enrollment_Vet_breakdown
+Business,MS in Taxation,2018,2,98,MS.TAX,Enrollment_Vet_breakdown
+Business,MS in Taxation,2019,3,97,MS.TAX,Enrollment_Vet_breakdown
+Business,MS in Taxation,2020,4,96,MS.TAX,Enrollment_Vet_breakdown
+Business,MS in Taxation,2021,5,95,MS.TAX,Enrollment_Vet_breakdown
+Business,MS in Taxation,2022,6,94,MS.TAX,Enrollment_Vet_breakdown
+Business,MS in Taxation,2023,5,95,MS.TAX,Enrollment_Vet_breakdown
+Accounting,School of Accounting,2018,16,84,School of Accounting,Enrollment_Vet_breakdown
+Accounting,School of Accounting,2019,20,80,School of Accounting,Enrollment_Vet_breakdown
+Accounting,School of Accounting,2020,30,70,School of Accounting,Enrollment_Vet_breakdown
+Accounting,School of Accounting,2021,52,48,School of Accounting,Enrollment_Vet_breakdown
+Accounting,School of Accounting,2022,58,42,School of Accounting,Enrollment_Vet_breakdown
+Accounting,School of Accounting,2023,41,59,School of Accounting,Enrollment_Vet_breakdown
+Taxation, Bruce F. Braden School of Taxation,2018,2,98,School of Taxation,Enrollment_Vet_breakdown
+Taxation, Bruce F. Braden School of Taxation,2019,4,96,School of Taxation,Enrollment_Vet_breakdown
+Taxation, Bruce F. Braden School of Taxation,2020,4,96,School of Taxation,Enrollment_Vet_breakdown
+Taxation, Bruce F. Braden School of Taxation,2021,5,95,School of Taxation,Enrollment_Vet_breakdown
+Taxation, Bruce F. Braden School of Taxation,2022,6,94,School of Taxation,Enrollment_Vet_breakdown
+Taxation, Bruce F. Braden School of Taxation,2023,4,96,School of Taxation,Enrollment_Vet_breakdown
+Undergraduate,School of Undergraduate Studies,2018,54,46,Undergraudate School,Enrollment_Vet_breakdown
+Undergraduate,School of Undergraduate Studies,2019,61,39,Undergraudate School,Enrollment_Vet_breakdown
+Undergraduate,School of Undergraduate Studies,2020,73,27,Undergraudate School,Enrollment_Vet_breakdown
+Undergraduate,School of Undergraduate Studies,2021,82,18,Undergraudate School,Enrollment_Vet_breakdown
+Undergraduate,School of Undergraduate Studies,2022,60,40,Undergraudate School,Enrollment_Vet_breakdown
+Undergraduate,School of Undergraduate Studies,2023,28,72,Undergraudate School,Enrollment_Vet_breakdown

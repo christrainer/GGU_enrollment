@@ -1,0 +1,138 @@
+School,Program,Academic Year,American/Alaska Native(%),Asian(%),Black or African American(%),Hispanic(%),Native Hawaiian or Other Pacific Islander(%),Two or more races(%),Unknown(%),White(%),Program/School,FileType
+Business,BA Management,2018,2,12,14,15,5,2,15,34,BA.MGMT,Enrollment_Race_breakdown
+Business,BA Management,2019,2,10,16,11,6,2,11,43,BA.MGMT,Enrollment_Race_breakdown
+Business,BA Management,2020,2,13,21,8,6,0,8,40,BA.MGMT,Enrollment_Race_breakdown
+Business,BA Management,2021,2,13,24,9,4,0,9,38,BA.MGMT,Enrollment_Race_breakdown
+Business,BA Management,2022,2,9,23,6,5,0,13,40,BA.MGMT,Enrollment_Race_breakdown
+Business,BA Management,2023,1,12,19,7,4,0,20,37,BA.MGMT,Enrollment_Race_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2018,0,7,2,2,1,0,70,18,BA.OLH,Enrollment_Race_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2019,12,15,23,15,4,0,4,27,BA.OLH,Enrollment_Race_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2020,2,6,25,8,8,0,8,42,BA.OLH,Enrollment_Race_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2021,1,7,30,8,6,1,4,42,BA.OLH,Enrollment_Race_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2022,0,11,29,11,2,0,4,42,BA.OLH,Enrollment_Race_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2023,0,20,40,5,5,0,15,15,BA.OLH,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2019,0,15,4,15,0,0,8,58,BA.PSYCH,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2020,1,7,20,13,1,0,9,48,BA.PSYCH,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2021,3,9,26,10,2,0,11,39,BA.PSYCH,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2022,6,7,20,14,7,0,11,36,BA.PSYCH,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2023,0,8,21,21,4,0,17,30,BA.PSYCH,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Accounting,2018,0,0,0,0,0,0,0,100,BS.ACCTG,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Accounting,2019,0,39,13,9,0,0,13,26,BS.ACCTG,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Accounting,2020,3,22,19,0,0,0,8,49,BS.ACCTG,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Accounting,2021,6,22,17,7,6,0,7,35,BS.ACCTG,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Accounting,2022,5,18,19,7,10,0,14,26,BS.ACCTG,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Accounting,2023,2,16,12,9,12,0,35,14,BS.ACCTG,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2018,0,0,0,0,0,0,0,0,BS.AML,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2019,0,0,0,0,0,0,0,0,BS.AML,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2020,0,0,0,0,0,0,0,0,BS.AML,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2021,0,0,0,0,0,0,0,0,BS.AML,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2022,0,0,0,0,0,0,0,0,BS.AML,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2023,0,0,0,0,0,0,67,33,BS.AML,Enrollment_Race_breakdown
+Business,BS in Business,2018,2,12,12,11,4,3,19,38,BS.BUSN,Enrollment_Race_breakdown
+Business,BS in Business,2019,2,12,17,11,4,1,13,40,BS.BUSN,Enrollment_Race_breakdown
+Business,BS in Business,2020,3,12,21,10,3,0,11,40,BS.BUSN,Enrollment_Race_breakdown
+Business,BS in Business,2021,4,13,22,9,2,0,9,41,BS.BUSN,Enrollment_Race_breakdown
+Business,BS in Business,2022,3,11,17,9,2,0,7,50,BS.BUSN,Enrollment_Race_breakdown
+Business,BS in Business,2023,4,12,15,8,3,0,8,49,BS.BUSN,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2018,0,7,2,2,1,0,70,18,BS.DA,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2019,0,10,5,16,5,0,10,53,BS.DA,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2020,0,18,10,8,3,0,5,56,BS.DA,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2021,2,12,19,8,2,0,12,46,BS.DA,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2022,0,15,24,7,2,0,7,44,BS.DA,Enrollment_Race_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2023,0,34,10,7,0,0,10,38,BS.DA,Enrollment_Race_breakdown
+Business,Ageno School of Business,2018,1,24,9,10,2,1,23,30,Business School,Enrollment_Race_breakdown
+Business,Ageno School of Business,2019,1,21,11,8,2,1,17,39,Business School,Enrollment_Race_breakdown
+Business,Ageno School of Business,2020,1,22,14,6,3,0,12,41,Business School,Enrollment_Race_breakdown
+Business,Ageno School of Business,2021,2,19,20,6,2,0,11,39,Business School,Enrollment_Race_breakdown
+Business,Ageno School of Business,2022,1,51,12,4,2,0,8,24,Business School,Enrollment_Race_breakdown
+Business,Ageno School of Business,2023,1,47,8,4,1,0,21,18,Business School,Enrollment_Race_breakdown
+Business,DBA,2018,0,21,10,5,0,2,26,36,DBA,Enrollment_Race_breakdown
+Business,DBA,2019,0,16,11,4,0,2,30,36,DBA,Enrollment_Race_breakdown
+Business,DBA,2020,0,14,7,5,0,2,29,43,DBA,Enrollment_Race_breakdown
+Business,DBA,2021,0,18,8,3,0,3,21,47,DBA,Enrollment_Race_breakdown
+Business,DBA,2022,0,95,0,0,0,0,1,3,DBA,Enrollment_Race_breakdown
+Business,DBA,2023,0,96,0,0,0,0,2,2,DBA,Enrollment_Race_breakdown
+Institutional,Institutional,2018,1,22,9,10,1,1,22,33,Institutional,Enrollment_Race_breakdown
+Institutional,Institutional,2019,2,22,11,9,1,1,17,37,Institutional,Enrollment_Race_breakdown
+Institutional,Institutional,2020,2,21,12,8,2,0,15,39,Institutional,Enrollment_Race_breakdown
+Institutional,Institutional,2021,2,19,16,9,2,0,14,38,Institutional,Enrollment_Race_breakdown
+Institutional,Institutional,2022,1,42,12,6,1,0,10,27,Institutional,Enrollment_Race_breakdown
+Institutional,Institutional,2023,1,40,7,6,1,0,28,17,Institutional,Enrollment_Race_breakdown
+Law,School of Law,2018,3,16,16,15,1,1,8,40,Law School,Enrollment_Race_breakdown
+Law,School of Law,2019,4,18,16,16,1,0,9,36,Law School,Enrollment_Race_breakdown
+Law,School of Law,2020,3,14,13,17,0,0,11,42,Law School,Enrollment_Race_breakdown
+Law,School of Law,2021,3,16,8,22,1,0,10,40,Law School,Enrollment_Race_breakdown
+Law,School of Law,2022,1,34,8,16,0,0,7,33,Law School,Enrollment_Race_breakdown
+Law,School of Law,2023,2,24,5,22,0,1,15,32,Law School,Enrollment_Race_breakdown
+Business,MBA,2018,0,28,8,8,2,1,26,27,MBA,Enrollment_Race_breakdown
+Business,MBA,2019,1,26,12,5,2,1,19,35,MBA,Enrollment_Race_breakdown
+Business,MBA,2020,2,25,15,6,4,0,15,33,MBA,Enrollment_Race_breakdown
+Business,MBA,2021,3,24,19,5,2,0,14,32,MBA,Enrollment_Race_breakdown
+Business,MBA,2022,0,70,8,2,0,0,6,14,MBA,Enrollment_Race_breakdown
+Business,MBA,2023,0,46,5,2,0,0,38,9,MBA,Enrollment_Race_breakdown
+Business,MS in Accounting Data and Analytics,2018,0,7,2,2,1,0,70,18,MS.ADA,Enrollment_Race_breakdown
+Business,MS in Accounting Data and Analytics,2019,0,36,9,0,0,0,18,36,MS.ADA,Enrollment_Race_breakdown
+Business,MS in Accounting Data and Analytics,2020,1,35,9,6,0,0,13,35,MS.ADA,Enrollment_Race_breakdown
+Business,MS in Accounting Data and Analytics,2021,1,44,5,4,0,0,13,32,MS.ADA,Enrollment_Race_breakdown
+Business,MS in Accounting Data and Analytics,2022,1,51,4,3,1,0,12,28,MS.ADA,Enrollment_Race_breakdown
+Business,MS in Accounting Data and Analytics,2023,0,34,5,6,0,0,36,20,MS.ADA,Enrollment_Race_breakdown
+Business,MS in Advanced Financial Planning,2018,0,4,4,0,0,0,23,68,MS.AFP,Enrollment_Race_breakdown
+Business,MS in Advanced Financial Planning,2019,0,14,0,0,0,0,14,73,MS.AFP,Enrollment_Race_breakdown
+Business,MS in Advanced Financial Planning,2020,0,18,0,0,0,0,9,73,MS.AFP,Enrollment_Race_breakdown
+Business,MS in Advanced Financial Planning,2021,0,8,0,0,0,0,12,80,MS.AFP,Enrollment_Race_breakdown
+Business,MS in Advanced Financial Planning,2022,0,10,0,0,0,0,15,75,MS.AFP,Enrollment_Race_breakdown
+Business,MS in Advanced Financial Planning,2023,0,10,0,0,0,0,29,62,MS.AFP,Enrollment_Race_breakdown
+Business,MS in Business Analytic,2018,0,34,8,3,0,0,34,21,MS.BA,Enrollment_Race_breakdown
+Business,MS in Business Analytic,2019,0,35,7,1,0,0,28,28,MS.BA,Enrollment_Race_breakdown
+Business,MS in Business Analytic,2020,2,48,4,0,0,0,15,31,MS.BA,Enrollment_Race_breakdown
+Business,MS in Business Analytic,2021,1,40,11,0,0,0,19,28,MS.BA,Enrollment_Race_breakdown
+Business,MS in Business Analytic,2022,2,76,3,0,0,0,9,11,MS.BA,Enrollment_Race_breakdown
+Business,MS in Business Analytic,2023,1,65,2,2,0,0,22,8,MS.BA,Enrollment_Race_breakdown
+Business,MS in Finance,2018,0,40,3,3,0,0,32,22,MS.FIN,Enrollment_Race_breakdown
+Business,MS in Finance,2019,0,42,6,2,0,0,30,20,MS.FIN,Enrollment_Race_breakdown
+Business,MS in Finance,2020,0,25,20,8,2,0,15,30,MS.FIN,Enrollment_Race_breakdown
+Business,MS in Finance,2021,2,27,13,4,2,0,22,29,MS.FIN,Enrollment_Race_breakdown
+Business,MS in Finance,2022,2,30,15,7,4,0,18,24,MS.FIN,Enrollment_Race_breakdown
+Business,MS in Finance,2023,0,32,8,6,4,0,28,22,MS.FIN,Enrollment_Race_breakdown
+Business,MS in Financial Planning,2018,0,22,12,8,2,0,20,35,MS.FIPL,Enrollment_Race_breakdown
+Business,MS in Financial Planning,2019,2,13,6,9,2,0,15,54,MS.FIPL,Enrollment_Race_breakdown
+Business,MS in Financial Planning,2020,2,12,16,4,4,0,7,55,MS.FIPL,Enrollment_Race_breakdown
+Business,MS in Financial Planning,2021,2,10,19,4,2,0,12,52,MS.FIPL,Enrollment_Race_breakdown
+Business,MS in Financial Planning,2022,3,7,17,7,0,0,17,50,MS.FIPL,Enrollment_Race_breakdown
+Business,MS in Financial Planning,2023,0,8,12,4,0,0,38,38,MS.FIPL,Enrollment_Race_breakdown
+Business,MS in Information Technology Management,2018,0,53,0,3,0,1,24,19,MS.ITM,Enrollment_Race_breakdown
+Business,MS in Information Technology Management,2019,0,50,0,0,0,2,19,29,MS.ITM,Enrollment_Race_breakdown
+Business,MS in Information Technology Management,2020,0,34,17,2,0,0,13,34,MS.ITM,Enrollment_Race_breakdown
+Business,MS in Information Technology Management,2021,0,29,28,2,2,0,9,31,MS.ITM,Enrollment_Race_breakdown
+Business,MS in Information Technology Management,2022,0,48,26,0,0,0,8,18,MS.ITM,Enrollment_Race_breakdown
+Business,MS in Information Technology Management,2023,0,45,10,2,0,0,37,6,MS.ITM,Enrollment_Race_breakdown
+Business,MS in Project Management,2018,0,24,6,7,4,3,16,40,MS.PM,Enrollment_Race_breakdown
+Business,MS in Project Management,2019,0,26,14,5,2,3,7,43,MS.PM,Enrollment_Race_breakdown
+Business,MS in Project Management,2020,2,19,15,4,2,0,10,48,MS.PM,Enrollment_Race_breakdown
+Business,MS in Project Management,2021,4,22,28,0,0,0,4,43,MS.PM,Enrollment_Race_breakdown
+Business,MS in Project Management,2022,2,20,26,4,0,0,4,43,MS.PM,Enrollment_Race_breakdown
+Business,MS in Project Management,2023,2,23,17,6,2,0,25,25,MS.PM,Enrollment_Race_breakdown
+Business,MS in Taxation,2018,1,23,3,4,1,1,33,34,MS.TAX,Enrollment_Race_breakdown
+Business,MS in Taxation,2019,1,28,4,4,1,1,27,36,MS.TAX,Enrollment_Race_breakdown
+Business,MS in Taxation,2020,0,30,2,4,0,1,25,37,MS.TAX,Enrollment_Race_breakdown
+Business,MS in Taxation,2021,1,32,3,5,1,0,19,39,MS.TAX,Enrollment_Race_breakdown
+Business,MS in Taxation,2022,1,30,6,7,1,0,17,39,MS.TAX,Enrollment_Race_breakdown
+Business,MS in Taxation,2023,0,32,6,5,0,0,22,35,MS.TAX,Enrollment_Race_breakdown
+Accounting,School of Accounting,2018,0,24,7,10,1,0,31,26,School of Accounting,Enrollment_Race_breakdown
+Accounting,School of Accounting,2019,2,31,9,9,1,0,20,28,School of Accounting,Enrollment_Race_breakdown
+Accounting,School of Accounting,2020,2,28,12,6,2,0,13,37,School of Accounting,Enrollment_Race_breakdown
+Accounting,School of Accounting,2021,2,27,16,9,3,0,9,34,School of Accounting,Enrollment_Race_breakdown
+Accounting,School of Accounting,2022,3,18,18,8,6,0,14,33,School of Accounting,Enrollment_Race_breakdown
+Accounting,School of Accounting,2023,4,17,13,9,9,0,32,17,School of Accounting,Enrollment_Race_breakdown
+Taxation, Bruce F. Braden School of Taxation,2018,1,24,3,4,1,1,33,34,School of Taxation,Enrollment_Race_breakdown
+Taxation, Bruce F. Braden School of Taxation,2019,1,28,4,4,1,1,26,36,School of Taxation,Enrollment_Race_breakdown
+Taxation, Bruce F. Braden School of Taxation,2020,1,31,2,4,0,1,24,37,School of Taxation,Enrollment_Race_breakdown
+Taxation, Bruce F. Braden School of Taxation,2021,1,33,3,5,1,0,19,39,School of Taxation,Enrollment_Race_breakdown
+Taxation, Bruce F. Braden School of Taxation,2022,1,31,6,7,1,0,17,38,School of Taxation,Enrollment_Race_breakdown
+Taxation, Bruce F. Braden School of Taxation,2023,0,28,5,4,0,0,30,32,School of Taxation,Enrollment_Race_breakdown
+Undergraduate,School of Undergraduate Studies,2018,3,12,14,13,3,2,17,36,Undergraudate School,Enrollment_Race_breakdown
+Undergraduate,School of Undergraduate Studies,2019,3,13,16,12,3,1,12,40,Undergraudate School,Enrollment_Race_breakdown
+Undergraduate,School of Undergraduate Studies,2020,3,13,20,9,3,0,9,43,Undergraudate School,Enrollment_Race_breakdown
+Undergraduate,School of Undergraduate Studies,2021,3,11,24,9,4,0,9,41,Undergraudate School,Enrollment_Race_breakdown
+Undergraduate,School of Undergraduate Studies,2022,3,12,23,9,3,0,9,41,Undergraudate School,Enrollment_Race_breakdown
+Undergraduate,School of Undergraduate Studies,2023,2,18,12,11,2,0,29,27,Undergraudate School,Enrollment_Race_breakdown

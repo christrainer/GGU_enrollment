@@ -1,0 +1,138 @@
+School,Program,Academic Year,International(%),Domestic(%),Program/School,FileType
+Business,BA Management,2018,1,99,BA.MGMT,Enrollment_International_breakdown
+Business,BA Management,2019,2,98,BA.MGMT,Enrollment_International_breakdown
+Business,BA Management,2020,1,99,BA.MGMT,Enrollment_International_breakdown
+Business,BA Management,2021,1,99,BA.MGMT,Enrollment_International_breakdown
+Business,BA Management,2022,1,99,BA.MGMT,Enrollment_International_breakdown
+Business,BA Management,2023,4,96,BA.MGMT,Enrollment_International_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2018,8,92,BA.OLH,Enrollment_International_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2019,0,100,BA.OLH,Enrollment_International_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2020,0,100,BA.OLH,Enrollment_International_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2021,0,100,BA.OLH,Enrollment_International_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2022,2,98,BA.OLH,Enrollment_International_breakdown
+Undergraduate,BA in Organizational Leadership and Human Skills Development,2023,10,90,BA.OLH,Enrollment_International_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2019,0,100,BA.PSYCH,Enrollment_International_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2020,0,100,BA.PSYCH,Enrollment_International_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2021,0,100,BA.PSYCH,Enrollment_International_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2022,0,100,BA.PSYCH,Enrollment_International_breakdown
+Undergraduate,Bachelor of Arts in Psychology,2023,0,100,BA.PSYCH,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Accounting,2018,0,100,BS.ACCTG,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Accounting,2019,0,100,BS.ACCTG,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Accounting,2020,0,100,BS.ACCTG,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Accounting,2021,0,100,BS.ACCTG,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Accounting,2022,0,100,BS.ACCTG,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Accounting,2023,0,100,BS.ACCTG,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2018,0,0,BS.AML,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2019,0,0,BS.AML,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2020,0,0,BS.AML,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2021,0,0,BS.AML,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2022,0,0,BS.AML,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Applied Machine Learning,2023,0,100,BS.AML,Enrollment_International_breakdown
+Business,BS in Business,2018,2,98,BS.BUSN,Enrollment_International_breakdown
+Business,BS in Business,2019,1,99,BS.BUSN,Enrollment_International_breakdown
+Business,BS in Business,2020,0,100,BS.BUSN,Enrollment_International_breakdown
+Business,BS in Business,2021,0,100,BS.BUSN,Enrollment_International_breakdown
+Business,BS in Business,2022,1,99,BS.BUSN,Enrollment_International_breakdown
+Business,BS in Business,2023,5,95,BS.BUSN,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2018,8,92,BS.DA,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2019,0,100,BS.DA,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2020,0,100,BS.DA,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2021,0,100,BS.DA,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2022,0,100,BS.DA,Enrollment_International_breakdown
+Undergraduate,Bachelor of Science in Data Analytics,2023,17,83,BS.DA,Enrollment_International_breakdown
+Business,Ageno School of Business,2018,20,80,Business School,Enrollment_International_breakdown
+Business,Ageno School of Business,2019,14,86,Business School,Enrollment_International_breakdown
+Business,Ageno School of Business,2020,9,91,Business School,Enrollment_International_breakdown
+Business,Ageno School of Business,2021,8,92,Business School,Enrollment_International_breakdown
+Business,Ageno School of Business,2022,10,90,Business School,Enrollment_International_breakdown
+Business,Ageno School of Business,2023,16,84,Business School,Enrollment_International_breakdown
+Business,DBA,2018,44,56,DBA,Enrollment_International_breakdown
+Business,DBA,2019,33,67,DBA,Enrollment_International_breakdown
+Business,DBA,2020,32,68,DBA,Enrollment_International_breakdown
+Business,DBA,2021,35,65,DBA,Enrollment_International_breakdown
+Business,DBA,2022,2,98,DBA,Enrollment_International_breakdown
+Business,DBA,2023,2,98,DBA,Enrollment_International_breakdown
+Institutional,Institutional,2018,17,83,Institutional,Enrollment_International_breakdown
+Institutional,Institutional,2019,12,88,Institutional,Enrollment_International_breakdown
+Institutional,Institutional,2020,8,92,Institutional,Enrollment_International_breakdown
+Institutional,Institutional,2021,7,93,Institutional,Enrollment_International_breakdown
+Institutional,Institutional,2022,8,92,Institutional,Enrollment_International_breakdown
+Institutional,Institutional,2023,10,90,Institutional,Enrollment_International_breakdown
+Law,School of Law,2018,7,93,Law School,Enrollment_International_breakdown
+Law,School of Law,2019,8,92,Law School,Enrollment_International_breakdown
+Law,School of Law,2020,6,94,Law School,Enrollment_International_breakdown
+Law,School of Law,2021,5,95,Law School,Enrollment_International_breakdown
+Law,School of Law,2022,5,95,Law School,Enrollment_International_breakdown
+Law,School of Law,2023,4,96,Law School,Enrollment_International_breakdown
+Business,MBA,2018,15,85,MBA,Enrollment_International_breakdown
+Business,MBA,2019,11,89,MBA,Enrollment_International_breakdown
+Business,MBA,2020,8,92,MBA,Enrollment_International_breakdown
+Business,MBA,2021,8,92,MBA,Enrollment_International_breakdown
+Business,MBA,2022,8,92,MBA,Enrollment_International_breakdown
+Business,MBA,2023,8,92,MBA,Enrollment_International_breakdown
+Business,MS in Accounting Data and Analytics,2018,8,92,MS.ADA,Enrollment_International_breakdown
+Business,MS in Accounting Data and Analytics,2019,10,90,MS.ADA,Enrollment_International_breakdown
+Business,MS in Accounting Data and Analytics,2020,9,91,MS.ADA,Enrollment_International_breakdown
+Business,MS in Accounting Data and Analytics,2021,17,83,MS.ADA,Enrollment_International_breakdown
+Business,MS in Accounting Data and Analytics,2022,21,79,MS.ADA,Enrollment_International_breakdown
+Business,MS in Accounting Data and Analytics,2023,26,74,MS.ADA,Enrollment_International_breakdown
+Business,MS in Advanced Financial Planning,2018,5,95,MS.AFP,Enrollment_International_breakdown
+Business,MS in Advanced Financial Planning,2019,4,96,MS.AFP,Enrollment_International_breakdown
+Business,MS in Advanced Financial Planning,2020,4,96,MS.AFP,Enrollment_International_breakdown
+Business,MS in Advanced Financial Planning,2021,0,100,MS.AFP,Enrollment_International_breakdown
+Business,MS in Advanced Financial Planning,2022,0,100,MS.AFP,Enrollment_International_breakdown
+Business,MS in Advanced Financial Planning,2023,0,100,MS.AFP,Enrollment_International_breakdown
+Business,MS in Business Analytic,2018,46,54,MS.BA,Enrollment_International_breakdown
+Business,MS in Business Analytic,2019,39,61,MS.BA,Enrollment_International_breakdown
+Business,MS in Business Analytic,2020,34,66,MS.BA,Enrollment_International_breakdown
+Business,MS in Business Analytic,2021,33,67,MS.BA,Enrollment_International_breakdown
+Business,MS in Business Analytic,2022,38,62,MS.BA,Enrollment_International_breakdown
+Business,MS in Business Analytic,2023,51,49,MS.BA,Enrollment_International_breakdown
+Business,MS in Finance,2018,41,59,MS.FIN,Enrollment_International_breakdown
+Business,MS in Finance,2019,33,67,MS.FIN,Enrollment_International_breakdown
+Business,MS in Finance,2020,15,85,MS.FIN,Enrollment_International_breakdown
+Business,MS in Finance,2021,16,84,MS.FIN,Enrollment_International_breakdown
+Business,MS in Finance,2022,27,73,MS.FIN,Enrollment_International_breakdown
+Business,MS in Finance,2023,33,67,MS.FIN,Enrollment_International_breakdown
+Business,MS in Financial Planning,2018,2,98,MS.FIPL,Enrollment_International_breakdown
+Business,MS in Financial Planning,2019,0,100,MS.FIPL,Enrollment_International_breakdown
+Business,MS in Financial Planning,2020,2,98,MS.FIPL,Enrollment_International_breakdown
+Business,MS in Financial Planning,2021,2,98,MS.FIPL,Enrollment_International_breakdown
+Business,MS in Financial Planning,2022,0,100,MS.FIPL,Enrollment_International_breakdown
+Business,MS in Financial Planning,2023,4,96,MS.FIPL,Enrollment_International_breakdown
+Business,MS in Information Technology Management,2018,68,32,MS.ITM,Enrollment_International_breakdown
+Business,MS in Information Technology Management,2019,58,42,MS.ITM,Enrollment_International_breakdown
+Business,MS in Information Technology Management,2020,26,74,MS.ITM,Enrollment_International_breakdown
+Business,MS in Information Technology Management,2021,14,86,MS.ITM,Enrollment_International_breakdown
+Business,MS in Information Technology Management,2022,40,60,MS.ITM,Enrollment_International_breakdown
+Business,MS in Information Technology Management,2023,64,36,MS.ITM,Enrollment_International_breakdown
+Business,MS in Project Management,2018,16,84,MS.PM,Enrollment_International_breakdown
+Business,MS in Project Management,2019,14,86,MS.PM,Enrollment_International_breakdown
+Business,MS in Project Management,2020,10,90,MS.PM,Enrollment_International_breakdown
+Business,MS in Project Management,2021,12,88,MS.PM,Enrollment_International_breakdown
+Business,MS in Project Management,2022,14,86,MS.PM,Enrollment_International_breakdown
+Business,MS in Project Management,2023,35,65,MS.PM,Enrollment_International_breakdown
+Business,MS in Taxation,2018,22,78,MS.TAX,Enrollment_International_breakdown
+Business,MS in Taxation,2019,19,81,MS.TAX,Enrollment_International_breakdown
+Business,MS in Taxation,2020,15,85,MS.TAX,Enrollment_International_breakdown
+Business,MS in Taxation,2021,12,88,MS.TAX,Enrollment_International_breakdown
+Business,MS in Taxation,2022,9,91,MS.TAX,Enrollment_International_breakdown
+Business,MS in Taxation,2023,9,91,MS.TAX,Enrollment_International_breakdown
+Accounting,School of Accounting,2018,22,78,School of Accounting,Enrollment_International_breakdown
+Accounting,School of Accounting,2019,14,86,School of Accounting,Enrollment_International_breakdown
+Accounting,School of Accounting,2020,9,91,School of Accounting,Enrollment_International_breakdown
+Accounting,School of Accounting,2021,6,94,School of Accounting,Enrollment_International_breakdown
+Accounting,School of Accounting,2022,1,99,School of Accounting,Enrollment_International_breakdown
+Accounting,School of Accounting,2023,2,98,School of Accounting,Enrollment_International_breakdown
+Taxation, Bruce F. Braden School of Taxation,2018,22,78,School of Taxation,Enrollment_International_breakdown
+Taxation, Bruce F. Braden School of Taxation,2019,19,81,School of Taxation,Enrollment_International_breakdown
+Taxation, Bruce F. Braden School of Taxation,2020,15,85,School of Taxation,Enrollment_International_breakdown
+Taxation, Bruce F. Braden School of Taxation,2021,12,88,School of Taxation,Enrollment_International_breakdown
+Taxation, Bruce F. Braden School of Taxation,2022,9,91,School of Taxation,Enrollment_International_breakdown
+Taxation, Bruce F. Braden School of Taxation,2023,8,92,School of Taxation,Enrollment_International_breakdown
+Undergraduate,School of Undergraduate Studies,2018,2,98,Undergraudate School,Enrollment_International_breakdown
+Undergraduate,School of Undergraduate Studies,2019,1,99,Undergraudate School,Enrollment_International_breakdown
+Undergraduate,School of Undergraduate Studies,2020,0,100,Undergraudate School,Enrollment_International_breakdown
+Undergraduate,School of Undergraduate Studies,2021,0,100,Undergraudate School,Enrollment_International_breakdown
+Undergraduate,School of Undergraduate Studies,2022,1,99,Undergraudate School,Enrollment_International_breakdown
+Undergraduate,School of Undergraduate Studies,2023,2,98,Undergraudate School,Enrollment_International_breakdown
