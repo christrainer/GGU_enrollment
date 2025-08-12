@@ -1,0 +1,15 @@
+# virtualenv
+.venv/
+venv/
+env/
+
+# python bytecode
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# IDE/editor
+.vscode/
+.idea/
